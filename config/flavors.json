@@ -1,0 +1,5 @@
+{
+  "DEV_API_BASE_URL": "",
+  "STAGING_API_BASE_URL": "",
+  "PROD_API_BASE_URL": ""
+}
